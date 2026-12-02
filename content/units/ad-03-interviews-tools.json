@@ -1,0 +1,201 @@
+{
+  "id": "ad-03-interviews-tools",
+  "title": "Diagnostic Interviews, Checklists & Rating Scales",
+  "domain": "ad",
+  "area": "Assessment & Diagnosis",
+  "order": 3,
+  "cur": "2",
+  "n27": "2",
+  "summary": "Unstructured, structured, and semi-structured diagnostic interviews, the DSM-5-TR emerging measures (cross-cutting, severity, WHODAS 2.0, personality inventories), common checklists like the SCL-90-R and ASEBA, and rating scale errors.",
+  "keyPoints": [
+    "Unstructured interviews are flexible, holistic, rapport-building, and efficient, but they depend on clinical judgment, lack reliability, and risk misdiagnosis.",
+    "Structured interviews ask standard questions in a fixed order with scoring rules. They improve reliability by reducing information variance and criterion variance, but feel rigid and can miss unexpected information.",
+    "Semi-structured interviews use tested questions but allow follow-up. They are a compromise: more reliable than unstructured, still somewhat dependent on the counselor's skill.",
+    "Examples of structured interviews: DIS, DISC (children), PRISM, IPDE (personality), ADIS-IV (anxiety), SIRS (malingering), EDE (eating), SUDDS-IV (substance use). SCICA is semi-structured (part of ASEBA).",
+    "DSM-5-TR emerging measures: cross-cutting symptom measures (screen many domains, track change), disorder-specific severity measures, WHODAS 2.0, and the Personality Inventory for DSM-5. They supplement, never replace, diagnosis.",
+    "WHODAS 2.0 assesses six disability domains: cognition, mobility, self-care, getting along, life activities, and participation.",
+    "The Personality Inventory for DSM-5 measures five maladaptive trait domains: negative affect, detachment, antagonism, disinhibition, and psychoticism.",
+    "SCL-90-R (90 items) and BSI (53 items) rate distress 0 to 4 across nine symptom scales plus the Global Severity Index, Positive Symptom Total, and Positive Symptom Distress Index. BSI-18 is a quick 18-item screen (somatization, depression, anxiety).",
+    "ASEBA collects ratings from multiple informants: CBCL (parent), TRF (teacher), YSR (youth 11-18). Scores include internalizing, externalizing, and total problems.",
+    "Rating scale errors: central tendency (clustering in the middle), leniency (avoiding unfavorable ratings), and the halo effect (first impressions coloring later ratings).",
+    "Conners-3 rates problem behavior in ages 6 to 18 from parent, teacher, and self-report forms and includes an ADHD index."
+  ],
+  "notes": [
+    {
+      "h": "Unstructured interviews",
+      "body": "You decide what to ask, what to follow up on, and what to set aside, testing hypotheses as you go.\n\n**Advantages:** builds rapport, tailored to the client, rich information, holistic, cost-effective.\n\n**Disadvantages:** prone to bias because it rests on clinical judgment, nonstandardized so reliability is low (two clinicians often reach different diagnoses), and higher risk of inaccurate diagnosis.\n\nUse when your purpose is to understand an individual client's unique story."
+    },
+    {
+      "h": "Structured interviews",
+      "body": "Explicit directions and standard questions in a set order, with rules for what to explore and a system for rating responses. Clinical judgment plays little role.\n\n**Why they're more reliable:** they reduce **information variance** (differences in questions asked, observations, and how information is integrated) and **criterion variance** (clear scoring rules make two clinicians score the same answer the same way). They also improve precision because clinicians apply inclusion and exclusion criteria correctly, and they need less training.\n\n**Disadvantages:** can't be tailored, may feel mechanical, can discourage clients from volunteering useful information, and the clinician may miss important observations while focusing on the script.\n\nUse for screening, research, or deciding whether a specific diagnosis is present.\n\n**Examples:** Diagnostic Interview Schedule (DIS) and DISC for children; PRISM (substance and mental disorders); International Personality Disorder Examination (IPDE); ADIS-IV (anxiety); Psychopathy Checklist (PCL); Structured Interview of Reported Symptoms (SIRS, for feigning); Eating Disorder Examination (EDE); SUDDS-IV."
+    },
+    {
+      "h": "Semi-structured interviews",
+      "body": "Carefully developed questions that elicit information consistently, but you may deviate to follow up on what the client raises. Example: the **Semi-structured Clinical Interview for Children and Adolescents (SCICA)**, part of ASEBA.\n\n**Advantages:** more reliable than unstructured, flexible, tailorable, consistent questions.\n\n**Disadvantages:** only partly standardized, open to counselor bias, answers may shift with the counselor's wording, and quality depends on the counselor's skill."
+    },
+    {
+      "h": "DSM-5-TR emerging measures (APA)",
+      "body": "Found in Section III of DSM-5-TR and online. Use at intake and at treatment intervals.\n\n- **Cross-cutting symptom measures:** self- or informant-rated screens of domains that matter across diagnoses (mood, anxiety, sleep, substance use, suicidality). Level 1 screens broadly; repeat to track change. They supplement a full assessment and are **not** a basis for diagnosis on their own.\n- **Severity measures:** disorder-specific, rating severity on a continuum for people diagnosed or near-threshold.\n- **WHODAS 2.0:** six domains of functioning and disability: cognition, mobility, self-care, getting along with others, life activities (household, school, work), and participation in community life.\n- **Personality Inventory for DSM-5 (PID-5):** five maladaptive trait domains: negative affect, detachment, antagonism, disinhibition, psychoticism. Client- or clinician-completed."
+    },
+    {
+      "h": "Checklists",
+      "body": "A client or observer marks the items that apply. Having several informants (parent and teacher) complete the same checklist gives multiple perspectives. Be careful with homemade checklists that lack reliability and validity data.\n\n- **SCL-90-R** (90 items) and **Brief Symptom Inventory** (53 items): distress rated 0 (not at all) to 4 (extremely). Use them two ways: scan endorsed items for interview topics, or score them for nine scales (somatization, obsessive-compulsive, interpersonal sensitivity, depression, anxiety, hostility, phobic anxiety, paranoid ideation, psychoticism) and three global indices: **Global Severity Index**, **Positive Symptom Total**, **Positive Symptom Distress Index**. Helpful for deciding on psychiatric referral.\n- **BSI-18:** 18 items, three subscales (somatization, depression, anxiety) and a Global Severity Index. Good when you need a quick screen.\n- **ASEBA (Achenbach):** modules from preschool to older adult. School-age: **CBCL/6-18** (parent), **TRF** (teacher), **YSR/11-18** (youth). Scores: competence scales, DSM-oriented scales, eight syndrome scales, and broad **Internalizing, Externalizing, and Total Problems** scores."
+    },
+    {
+      "h": "Rating scales and their errors",
+      "body": "Rating scales capture the **degree** of a problem or trait, so they are a step beyond checklists. Some use numbers (1 = not at all to 5 = extremely); **semantic differential** scales use bipolar adjectives (sad/happy).\n\n**Common rating errors:**\n- **Central tendency:** avoiding the extremes and clustering in the middle.\n- **Leniency:** reluctance to give unfavorable ratings, so ratings drift high.\n- **Halo effect:** a first impression (positive or negative) colors later ratings.\n\nInformal scales (rate severity 1 to 10, or confidence that things can change) are quick and efficient but have compromised validity and are open to bias.\n\n**Conners-3:** parent, teacher, and self-report forms (self-report ages 8 to 18; overall ages 6 to 18) for problem behavior, with an ADHD index used in ADHD assessment."
+    }
+  ],
+  "podcast": [
+    {
+      "title": "Three ways to interview",
+      "lines": [
+        { "s": "Sam", "t": "I tend to just have a conversation at intake. Is that an unstructured interview?" },
+        { "s": "Maya", "t": "It is. You decide what to ask and what to follow, and you test your hunches as you go. It's great for rapport, it's tailored to the person, it's holistic, and it's efficient." },
+        { "s": "Sam", "t": "But?" },
+        { "s": "Maya", "t": "But it rests on clinical judgment, so it's vulnerable to bias, and its reliability is low. Two clinicians interviewing the same client can land on different diagnoses. That's the risk." },
+        { "s": "Sam", "t": "And the structured version fixes that?" },
+        { "s": "Maya", "t": "Mostly. A structured interview gives you standard questions in a fixed order, rules for which areas to explore, and a scoring system. It reduces two kinds of variance. Information variance is when clinicians ask different questions or pull the information together differently. Criterion variance is when they apply different standards to the same answer." },
+        { "s": "Sam", "t": "Information variance, criterion variance. Got it." },
+        { "s": "Maya", "t": "Structured interviews are more precise, they apply exclusion criteria correctly, and they take less training. The downside is rigidity. Some clients feel processed, they may not volunteer things outside the script, and you might miss an important observation while you're reading questions." },
+        { "s": "Sam", "t": "So semi-structured is the middle ground." },
+        { "s": "Maya", "t": "Exactly. Tested questions asked consistently, but you're allowed to follow up. More reliable than unstructured, more flexible than structured, though the quality still depends on your skill and wording." },
+        { "s": "Sam", "t": "Exam rule of thumb?" },
+        { "s": "Maya", "t": "Unstructured to understand an individual's story. Structured to screen or confirm whether a specific diagnosis is present, or when you need high reliability." }
+      ]
+    },
+    {
+      "title": "Names to recognize",
+      "lines": [
+        { "s": "Sam", "t": "There are so many acronyms. Which structured interviews matter?" },
+        { "s": "Maya", "t": "Recognize them more than memorize them. The DIS is the Diagnostic Interview Schedule, and the DISC is the version for children. The IPDE assesses personality disorders. The ADIS covers anxiety disorders. The EDE is for eating disorders." },
+        { "s": "Sam", "t": "And the SIRS?" },
+        { "s": "Maya", "t": "Structured Interview of Reported Symptoms. It's used to detect feigning, so it connects back to malingering. The PCL is the Psychopathy Checklist, and the SUDDS covers substance use." },
+        { "s": "Sam", "t": "Any semi-structured example?" },
+        { "s": "Maya", "t": "The SCICA, the Semi-structured Clinical Interview for Children and Adolescents. It's part of the Achenbach system, which we'll get to." }
+      ]
+    },
+    {
+      "title": "The DSM's own measures",
+      "lines": [
+        { "s": "Maya", "t": "DSM-5-TR includes what it calls emerging measures, in Section III and on the APA website." },
+        { "s": "Sam", "t": "What kinds?" },
+        { "s": "Maya", "t": "Four. Cross-cutting symptom measures screen domains that matter across diagnoses, like mood, anxiety, sleep, substance use, and suicidal thoughts. You can repeat them to track progress." },
+        { "s": "Sam", "t": "Can I diagnose from them?" },
+        { "s": "Maya", "t": "No, and that's a likely exam point. They supplement a full assessment and guide treatment, but they aren't the sole basis for a diagnosis." },
+        { "s": "Sam", "t": "What else?" },
+        { "s": "Maya", "t": "Severity measures are disorder-specific and rate severity on a continuum. Then the WHODAS 2.0, the World Health Organization Disability Assessment Schedule. It covers six domains: cognition, mobility, self-care, getting along with others, life activities, and participation in the community." },
+        { "s": "Sam", "t": "Six domains of functioning. And the fourth measure?" },
+        { "s": "Maya", "t": "The Personality Inventory for DSM-5. It rates five maladaptive trait domains: negative affect, detachment, antagonism, disinhibition, and psychoticism." }
+      ]
+    },
+    {
+      "title": "Checklists and rating scales",
+      "lines": [
+        { "s": "Sam", "t": "What's the difference between a checklist and a rating scale?" },
+        { "s": "Maya", "t": "A checklist asks which items apply. A rating scale asks how much. So rating scales are a step more detailed." },
+        { "s": "Sam", "t": "Which checklists should I know?" },
+        { "s": "Maya", "t": "The SCL-90-R has ninety symptoms rated from zero to four. The Brief Symptom Inventory is the fifty-three item version, and the BSI-18 is a quick eighteen-item screen. The longer ones give nine symptom scales plus a Global Severity Index, which helps you decide whether a psychiatric referral makes sense." },
+        { "s": "Sam", "t": "And the Achenbach system?" },
+        { "s": "Maya", "t": "ASEBA gathers ratings from several people. For school-age kids, a parent fills out the Child Behavior Checklist, a teacher does the Teacher Report Form, and youth from eleven to eighteen complete the Youth Self-Report. You get internalizing, externalizing, and total problem scores." },
+        { "s": "Sam", "t": "Multiple informants. That theme keeps coming back." },
+        { "s": "Maya", "t": "It does. Now, rating errors. Central tendency is when people avoid the extremes and cluster in the middle. Leniency is when they avoid giving unfavorable ratings. And the halo effect is when a first impression, good or bad, colors every rating that follows." },
+        { "s": "Sam", "t": "So a teacher who adores a charming student might underrate his attention problems." },
+        { "s": "Maya", "t": "That's a positive halo. Last name to know: the Conners-3, with parent, teacher, and self-report forms and an ADHD index. Self-check: two clinicians score the same answer differently. What kind of variance is that?" },
+        { "s": "Sam", "t": "Criterion variance." },
+        { "s": "Maya", "t": "Exactly right." }
+      ]
+    }
+  ],
+  "flashcards": [
+    { "id": "ad-03-c1", "q": "Advantages of unstructured interviews", "a": "Build rapport, tailored to the client, rich and holistic information, cost-effective." },
+    { "id": "ad-03-c2", "q": "Disadvantages of unstructured interviews", "a": "Prone to clinician bias, nonstandardized with low reliability, higher risk of inaccurate diagnosis." },
+    { "id": "ad-03-c3", "q": "Information variance", "a": "Differences between clinicians in the questions asked, observations made, and how information is integrated. Reduced by structured interviews." },
+    { "id": "ad-03-c4", "q": "Criterion variance", "a": "Differences in the standards clinicians use to score or classify the same response. Reduced by clear scoring rules." },
+    { "id": "ad-03-c5", "q": "Disadvantages of structured interviews", "a": "Can't be tailored, may feel mechanical, discourage volunteered information, and clinicians may miss observations." },
+    { "id": "ad-03-c6", "q": "Semi-structured interview", "a": "Tested, consistent questions with freedom to follow up. Example: SCICA (part of ASEBA)." },
+    { "id": "ad-03-c7", "q": "What does the SIRS assess?", "a": "Feigned or exaggerated symptoms (malingering)." },
+    { "id": "ad-03-c8", "q": "Can DSM-5-TR cross-cutting measures be the basis for a diagnosis?", "a": "No. They supplement a comprehensive assessment and track change over time." },
+    { "id": "ad-03-c9", "q": "Six domains of the WHODAS 2.0", "a": "Cognition, mobility, self-care, getting along with others, life activities, participation." },
+    { "id": "ad-03-c10", "q": "Five domains of the Personality Inventory for DSM-5", "a": "Negative affect, detachment, antagonism, disinhibition, psychoticism." },
+    { "id": "ad-03-c11", "q": "SCL-90-R global indices", "a": "Global Severity Index, Positive Symptom Total, Positive Symptom Distress Index (plus nine symptom scales)." },
+    { "id": "ad-03-c12", "q": "BSI-18 subscales", "a": "Somatization, depression, anxiety, plus a Global Severity Index." },
+    { "id": "ad-03-c13", "q": "ASEBA school-age forms and who completes them", "a": "CBCL/6-18 (parent), Teacher Report Form (teacher), Youth Self-Report/11-18 (youth)." },
+    { "id": "ad-03-c14", "q": "Central tendency error", "a": "Raters avoid extremes and cluster ratings in the middle." },
+    { "id": "ad-03-c15", "q": "Leniency error", "a": "Raters avoid unfavorable ratings, so ratings skew high." },
+    { "id": "ad-03-c16", "q": "Halo effect", "a": "A first impression, positive or negative, colors later ratings." },
+    { "id": "ad-03-c17", "q": "Semantic differential scale", "a": "A rating scale using bipolar adjective pairs, such as sad/happy or decisive/indecisive." }
+  ],
+  "quiz": [
+    {
+      "id": "ad-03-q1",
+      "q": "A research clinic needs two clinicians to reach the same diagnosis for each participant. Which approach is best?",
+      "options": ["Unstructured interview", "Structured diagnostic interview", "Projective testing", "Informal rating scale"],
+      "answer": 1,
+      "why": "Structured interviews maximize reliability by standardizing questions and scoring."
+    },
+    {
+      "id": "ad-03-q2",
+      "q": "Two counselors hear the same answer but score it differently. This is:",
+      "options": ["Information variance", "Criterion variance", "Halo effect", "Central tendency"],
+      "answer": 1,
+      "why": "Criterion variance is differing standards for scoring or classifying the same information."
+    },
+    {
+      "id": "ad-03-q3",
+      "q": "A counselor wants consistent questions but the freedom to follow up on a teen's unexpected disclosure. Which format fits?",
+      "options": ["Structured", "Semi-structured", "Unstructured", "Checklist only"],
+      "answer": 1,
+      "why": "Semi-structured interviews combine standardized questions with flexibility to probe."
+    },
+    {
+      "id": "ad-03-q4",
+      "q": "Which instrument assesses functioning in cognition, mobility, self-care, getting along, life activities, and participation?",
+      "options": ["PID-5", "WHODAS 2.0", "SCL-90-R", "CBCL"],
+      "answer": 1,
+      "why": "The WHODAS 2.0 measures disability across six domains."
+    },
+    {
+      "id": "ad-03-q5",
+      "q": "A teacher rates a well-liked, polite student as having few behavior problems despite frequent disruptions. This reflects:",
+      "options": ["Leniency error", "Positive halo effect", "Central tendency", "Criterion variance"],
+      "answer": 1,
+      "why": "A positive first impression coloring later ratings is a positive halo effect."
+    },
+    {
+      "id": "ad-03-q6",
+      "q": "To gather information about a 12-year-old from parent, teacher, and the child, a counselor would use:",
+      "options": ["The ASEBA (CBCL, TRF, YSR)", "The BSI-18", "The IPDE", "The WHODAS 2.0"],
+      "answer": 0,
+      "why": "ASEBA provides parallel forms for parents (CBCL), teachers (TRF), and youth ages 11-18 (YSR)."
+    },
+    {
+      "id": "ad-03-q7",
+      "q": "A client's Level 1 Cross-Cutting Symptom Measure shows elevated anxiety. The counselor should:",
+      "options": ["Diagnose generalized anxiety disorder", "Use it as a prompt for further assessment", "Ignore it because it is not standardized", "Refer for inpatient care"],
+      "answer": 1,
+      "why": "Cross-cutting measures flag areas for deeper assessment; they are not diagnostic on their own."
+    },
+    {
+      "id": "ad-03-q8",
+      "q": "Which is a disadvantage of structured interviews?",
+      "options": ["Low reliability", "Require more training than unstructured interviews", "May discourage clients from volunteering relevant information", "High criterion variance"],
+      "answer": 2,
+      "why": "Rigid structure can keep clients from sharing information outside the scripted questions."
+    },
+    {
+      "id": "ad-03-q9",
+      "q": "Which DSM-5 measure assesses negative affect, detachment, antagonism, disinhibition, and psychoticism?",
+      "options": ["WHODAS 2.0", "Personality Inventory for DSM-5", "Cross-Cutting Symptom Measure", "MMPI-3"],
+      "answer": 1,
+      "why": "The PID-5 measures the five maladaptive personality trait domains."
+    },
+    {
+      "id": "ad-03-q10",
+      "q": "A client rates every item on a 1-7 scale as a 4. This pattern most suggests:",
+      "options": ["Halo effect", "Leniency error", "Central tendency error", "Malingering"],
+      "answer": 2,
+      "why": "Clustering in the middle of the scale is central tendency error."
+    }
+  ]
+}

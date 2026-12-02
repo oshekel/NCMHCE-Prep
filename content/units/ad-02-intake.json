@@ -1,0 +1,233 @@
+{
+  "id": "ad-02-intake",
+  "title": "The Intake Interview",
+  "domain": "ad",
+  "area": "Assessment & Diagnosis",
+  "order": 2,
+  "cur": "2",
+  "n27": "2",
+  "summary": "What to gather at intake: legal and safety screening, the biopsychosocial history, social functioning, medical history and medication side effects, substance use, level of care, referrals, and the DSM-5-TR cultural formulation tools.",
+  "keyPoints": [
+    "Screen for legal, ethical, and safety issues first. Suicidal ideation or medical danger (such as alcohol withdrawal) redirects the intake toward safety and possibly immediate referral.",
+    "The biopsychosocial assessment integrates biological, psychological, and social factors and looks at precipitating, predisposing, and maintaining factors through a person-in-environment lens.",
+    "Core intake areas: presenting problem, appearance, current functioning, medical history, past treatment, family, developmental history, education and work, and cultural influences.",
+    "The presenting problem may not be the real problem; it may be a safer topic to disclose. Start with a brief, neutral prompt such as 'What brings you in today?'",
+    "Refer for a medical evaluation when you see signs of delirium or dementia, long-standing depression, abrupt personality change, heavy substance use, a serious eating disturbance, or new physical symptoms.",
+    "Get a signed release before coordinating with other providers, and collect a full list of prescription and over-the-counter medications.",
+    "Older adults metabolize drugs more slowly and are prone to side effects, interactions, and misuse of medication. Coordinate with their prescriber.",
+    "Know classic side effects: SSRIs (GI upset, sexual dysfunction), TCAs (anticholinergic effects), MAOIs (hypertensive crisis with tyramine), benzodiazepines (sedation, withdrawal), lithium (tremor, thirst; toxicity causes vomiting, confusion), antipsychotics (tardive dyskinesia, neuroleptic malignant syndrome).",
+    "Ask about substance use routinely and directly. Screeners: SASSI-4, CAGE, CAGE-AID, MAST, DAST, T-ACE.",
+    "Indicators for inpatient substance treatment include danger to self or others, severe withdrawal risk (seizures, DTs), serious medical or psychiatric problems, failed outpatient treatment, and no social support.",
+    "Level of care follows medical necessity: services that treat DSM-diagnosed symptoms, follow evidence-based standards, use the least restrictive setting, and cost no more than equally effective options.",
+    "Refer when there are medical or medication needs, assessments outside your competence, social service needs, a specialist would serve the client better, or you can't bracket your personal values.",
+    "DSM-5-TR cultural tools: the Outline for Cultural Formulation (identity, conceptualization of distress, stressors and resilience, the client-clinician relationship) and the 16-question Cultural Formulation Interview."
+  ],
+  "notes": [
+    {
+      "h": "Where intake begins",
+      "body": "Assessment starts at the first greeting. Review intake paperwork and demographics first, then screen for **legal and ethical issues** that require immediate action.\n\nA **crisis** can interrupt the intake: if the client presents with suicidal ideation, the focus shifts to safety and may lead to a referral for crisis stabilization or inpatient care. Significant medical problems, such as drug or alcohol withdrawal, also call for immediate referral."
+    },
+    {
+      "h": "The biopsychosocial assessment",
+      "body": "Use a multidimensional framework that integrates **biological, psychological, and social** factors.\n\n- Look for **precipitating** (triggering), **predisposing** (risk), and **maintaining** factors.\n- Use the **person-in-environment** view: the client and their environment influence each other in both directions, so interventions aim for a better fit between them.\n\nTypical intake areas (Whiston): presenting problem; physical appearance; current functioning at work, school, relationships, and leisure; medical history and current health; past counseling or psychiatric history; family and relationships; developmental history; education and work history; and cultural influences such as ethnicity, acculturation, SES, orientation, and discrimination."
+    },
+    {
+      "h": "Social functioning",
+      "body": "Social functioning is the client's motivation, capacity, and opportunity to meet basic needs and perform major social roles as their community defines them.\n\nAreas to explore (as relevant): independent living, hygiene, housing, nutrition and health care, adjusting to disability, coping with everyday problems, coping with mental illness or addiction, spirituality, citizenship and legal concerns, family life, friendships and support, use of community resources, community belonging, education, employment, money management, and leisure.\n\nSocial role problems involve trouble fulfilling role obligations or conflict in relationships. Ask: How big is the gap between role performance and expectation? Is it a lack of knowledge or skill, or a rejection of the role?"
+    },
+    {
+      "h": "The presenting problem",
+      "body": "Invite it with something brief and neutral: 'You came in to see me about something today.' Some clients, especially guarded children and teens, need a warm-up first.\n\nThe presenting problem is what the client says is wrong. It **may not be the actual problem**; it may be a distortion or a safer topic. Problems usually sit in a **problem system** of people and environments that produce and maintain them.\n\nUseful questions: How does the client see it? Any legal mandates? Any health or safety issues? Specific symptoms? Who and what systems are involved? Severity, duration, frequency, and where and when it happens? Consequences? Emotional reactions and meaning? Developmental stage? Coping attempts, strengths, supports, and cultural factors?"
+    },
+    {
+      "h": "Medical history and referral cues",
+      "body": "Counselors don't give medical advice, but they must recognize when a medical problem may be undiagnosed. Refer for medical evaluation if you see:\n- Signs of **delirium** or **dementia**\n- Long-standing depression\n- **Abrupt personality change**, or a sudden change in a child's intellectual or behavioral functioning\n- Heavy or long-term alcohol or drug use\n- A serious eating disturbance (emaciation, laxative misuse, dental erosion)\n- Possible HIV disease\n- Recent loss of physical function or persistent physical symptoms (chest pain, headaches, dizziness)\n\nAsk whether the client is under medical care, when they last had an exam, what medications they take (prescription and OTC), whether those help, and about side effects. Clients from groups that underuse health care may need questions about access, affordability, and cultural acceptability. Get a **signed release** before coordinating with providers. In an emergency, call emergency services."
+    },
+    {
+      "h": "Medications and side effects",
+      "body": "Ask explicitly about side effects; clients may not connect symptoms to their medication.\n\n- **SSRIs** (Prozac, Zoloft): stomach upset, sexual dysfunction, headache.\n- **Tricyclics** (imipramine, clomipramine): anticholinergic effects (dry mouth, blurred vision, constipation, urinary retention), cardiovascular effects, weight gain, drowsiness.\n- **MAOIs**: with tyramine-rich foods or certain drugs can cause a **hypertensive crisis**.\n- **Benzodiazepines** (Valium, Xanax, Ativan): drowsiness, impaired coordination, risk of withdrawal; dangerous with alcohol.\n- **Beta-blockers**: reduce physical anxiety symptoms; can slow heart rate.\n- **Lithium**: early nausea, fine tremor, thirst, frequent urination. **Toxicity** brings diarrhea, vomiting, slurred speech, poor coordination, confusion.\n- **Stimulants** (Ritalin, Adderall): insomnia, poor appetite, palpitations; possible growth suppression.\n- **Traditional antipsychotics** (Haldol, Thorazine): extrapyramidal effects, **tardive dyskinesia**, and **neuroleptic malignant syndrome** (rigidity, fever, fast heart rate, altered consciousness).\n- **Atypical antipsychotics** (clozapine): blood dyscrasias; often used when older drugs fail.\n\nPotentially dangerous side effects or misuse (too much, too little, mixing with alcohol) need prompt referral to the prescriber.\n\n**Older adults:** slower liver and kidney clearance, more side effects and interactions, and intentional or accidental misuse. Consult their physician about the regimen."
+    },
+    {
+      "h": "Assessing substance use",
+      "body": "Ask about alcohol and drugs as a **routine** part of every assessment, directly and without vagueness.\n\nWarning signs: more than two drinks a day, blackouts or medical problems, memory impairment, social withdrawal or fights, work or school problems, financial or legal trouble, neglected appearance. Watch for signs of intoxication or hangover in session.\n\n**Screeners:** SASSI-4 (includes nonmedical prescription use; SASSI-A2 for ages 12 to 18; Spanish and ASL versions), CAGE, CAGE-AID (adds drugs), DAST, Alcohol Dependence Scale, T-ACE, and MAST.\n\nIf screening is positive, take a detailed history: substances, amount, frequency, and last use; tolerance and withdrawal; consequences; behavior and personality changes while using. Be straightforward and nonjudgmental, explain confidentiality, and (with consent) get collateral reports because clients often minimize.\n\n**Inpatient indicators:** imminent danger, significant psychopathology, serious medical complications, high-risk withdrawal (seizures, DTs), high tolerance, failed outpatient attempts, no social support, severely impaired functioning. Medically supervised detox is usually part of inpatient care."
+    },
+    {
+      "h": "Level of care and referrals",
+      "body": "**Level of care** places the client in the setting and intensity they need, guided by **medical necessity**. Services must (1) treat symptoms of a DSM-5-TR condition, (2) follow evidence-based standards, (3) be delivered in the **least restrictive** setting, and (4) cost no more than equally effective alternatives. Managed care usually reimburses only medically necessary services.\n\nSettings range from inpatient, partial hospitalization or crisis stabilization, residential, intensive outpatient, to outpatient.\n\n**Refer** when the client needs medical evaluation or medication management (often with a psychiatrist or psychiatric nurse practitioner while continuing counseling), needs an assessment outside your competence, would benefit from social services, would be better served by a specialist (severe eating disorder, psychosis), or when you can't bracket your personal beliefs. Find resources through social services, hospitals, and colleagues."
+    },
+    {
+      "h": "Cultural formulation tools",
+      "body": "DSM-5-TR offers three culture tools:\n\n- **Outline for Cultural Formulation:** assesses (1) cultural identity, (2) cultural conceptualization of distress, (3) psychosocial stressors and cultural features of vulnerability and resilience, and (4) cultural features of the client-clinician relationship.\n- **Cultural Formulation Interview (CFI):** a semi-structured, 16-question interview with four domains: cultural definition of the problem; cultural perceptions of cause, context, and support; cultural factors affecting self-coping and past help-seeking; and cultural factors affecting current help-seeking.\n- Supplementary modules and the Glossary of Cultural Concepts of Distress."
+    }
+  ],
+  "podcast": [
+    {
+      "title": "First minutes of an intake",
+      "lines": [
+        { "s": "Sam", "t": "Let's say a new client just sat down. What am I doing first?" },
+        { "s": "Maya", "t": "Before the life story, you're screening. Are there legal or ethical issues that need immediate action? Is anyone in danger? Is there a medical emergency?" },
+        { "s": "Sam", "t": "So if they mention suicidal thoughts in minute five..." },
+        { "s": "Maya", "t": "Then the intake turns into a safety assessment. Depending on your setting, that might mean a referral to crisis stabilization or inpatient care. Same thing if someone is in active alcohol withdrawal. That's a medical issue first." },
+        { "s": "Sam", "t": "On the exam, safety always jumps the line." },
+        { "s": "Maya", "t": "Always. Once safety is clear, you move into the biopsychosocial assessment. Biological, psychological, and social factors, and how they interact." },
+        { "s": "Sam", "t": "I remember precipitating, predisposing, and maintaining factors from school." },
+        { "s": "Maya", "t": "Good. What triggered it, what made them vulnerable, and what keeps it going. And you view it through a person-in-environment lens. The client shapes their environment and the environment shapes them, so you're looking for a better fit between the two." },
+        { "s": "Sam", "t": "What areas do I need to cover?" },
+        { "s": "Maya", "t": "Presenting problem, appearance, current functioning at work and home, medical history, past treatment, family and relationships, developmental history, education and work, and cultural influences like acculturation, SES, and discrimination." }
+      ]
+    },
+    {
+      "title": "The problem behind the problem",
+      "lines": [
+        { "s": "Sam", "t": "How do I get someone talking about why they're here?" },
+        { "s": "Maya", "t": "Keep it brief and neutral. Something like, you came in to see me about something today. With a guarded teenager you may need a little warm-up first." },
+        { "s": "Sam", "t": "And whatever they say first is the presenting problem." },
+        { "s": "Maya", "t": "Right, but here's the exam trap. The presenting problem isn't always the actual problem. It may be a distorted version, or simply the safest thing to say out loud. The couple who come in about the kid's grades may really be struggling with their marriage." },
+        { "s": "Sam", "t": "So I keep the door open." },
+        { "s": "Maya", "t": "Yes, and you think in terms of a problem system: the people and settings that create and maintain the problem. Ask about severity, how long it's been going on, when and where it shows up, consequences, what it means to the client, what they've tried, and what strengths and supports they have." },
+        { "s": "Sam", "t": "What about social functioning?" },
+        { "s": "Maya", "t": "That's whether the client can meet basic needs and perform their major social roles, as their community defines them. Housing, health, family life, work, money, friends, community. You don't need all of it every time. Follow what the presenting problem points to." },
+        { "s": "Sam", "t": "And if they're struggling in a role, like as a parent?" },
+        { "s": "Maya", "t": "Ask whether it's a lack of knowledge or skill, which you can teach, or whether they're rejecting the role, which calls for a different conversation." }
+      ]
+    },
+    {
+      "title": "When it might be medical",
+      "lines": [
+        { "s": "Maya", "t": "This part matters a lot. We don't give medical advice, but we do need to spot when something medical may be going on." },
+        { "s": "Sam", "t": "What are the red flags?" },
+        { "s": "Maya", "t": "Signs of delirium or dementia. Long-standing depression. An abrupt personality change, or a sudden change in a child's thinking or behavior. Heavy or long-term substance use. A serious eating disturbance. Or new physical symptoms like chest pain, dizziness, or headaches." },
+        { "s": "Sam", "t": "Any of those, I refer for a medical evaluation." },
+        { "s": "Maya", "t": "Yes. Ask when they last saw a doctor, what they're taking, including over-the-counter meds, and whether they're having side effects. And get a signed release before you coordinate with any provider." },
+        { "s": "Sam", "t": "Let's do the side effects. That's a lot of memorizing." },
+        { "s": "Maya", "t": "Let's make it quick. SSRIs: stomach upset and sexual side effects. Tricyclics: anticholinergic effects, so dry mouth, blurred vision, constipation. MAOIs: the big one is hypertensive crisis if they eat tyramine-rich foods like aged cheese." },
+        { "s": "Sam", "t": "Benzos?" },
+        { "s": "Maya", "t": "Drowsiness, coordination problems, and withdrawal risk. Dangerous with alcohol. Lithium: fine tremor, thirst, frequent urination early on. Toxicity shows up as vomiting, diarrhea, slurred speech, and confusion, and that needs urgent medical attention." },
+        { "s": "Sam", "t": "And antipsychotics." },
+        { "s": "Maya", "t": "Older antipsychotics like Haldol can cause tardive dyskinesia, those involuntary movements of the face and tongue, and neuroleptic malignant syndrome: rigidity, high fever, racing heart, altered consciousness. That's an emergency." },
+        { "s": "Sam", "t": "And older adults?" },
+        { "s": "Maya", "t": "They clear drugs more slowly, so side effects and interactions are more common, and they may skip or stretch doses to save money. Coordinate with their physician." }
+      ]
+    },
+    {
+      "title": "Asking about substances",
+      "lines": [
+        { "s": "Sam", "t": "I sometimes feel awkward asking about drinking." },
+        { "s": "Maya", "t": "Make it routine and direct. Everyone gets asked. Vague questions actually make it easier for clients to dodge." },
+        { "s": "Sam", "t": "What screening tools should I know?" },
+        { "s": "Maya", "t": "The SASSI-4, which now screens for nonmedical prescription drug use too, with a teen version for ages twelve to eighteen. The CAGE, and the CAGE-AID, which adds other drugs. The MAST for alcohol, the DAST for drugs, and the T-ACE." },
+        { "s": "Sam", "t": "And if the screen is positive?" },
+        { "s": "Maya", "t": "Take a detailed history: what, how much, how often, last use, tolerance and withdrawal, consequences, and behavior changes while using. Stay nonjudgmental, explain confidentiality, and with consent, talk to family or others, since people often minimize." },
+        { "s": "Sam", "t": "When does someone need inpatient care?" },
+        { "s": "Maya", "t": "Danger to self or others, risky withdrawal like seizures or delirium tremens, serious medical or psychiatric complications, high tolerance, outpatient treatment that's already failed, no social support, or severely impaired functioning." }
+      ]
+    },
+    {
+      "title": "Level of care, referrals, and culture",
+      "lines": [
+        { "s": "Maya", "t": "Let's wrap up with where the client should be treated." },
+        { "s": "Sam", "t": "Level of care." },
+        { "s": "Maya", "t": "Right, and it's driven by medical necessity. Services must treat symptoms of a DSM condition, follow evidence-based standards, be delivered in the least restrictive setting, and not cost more than an equally effective option." },
+        { "s": "Sam", "t": "Least restrictive. That phrase shows up everywhere." },
+        { "s": "Maya", "t": "It does. The ladder runs from outpatient, to intensive outpatient, to partial hospitalization or crisis stabilization, to residential, to inpatient." },
+        { "s": "Sam", "t": "When should I refer out?" },
+        { "s": "Maya", "t": "When there's a medical need or medication management, which often means a psychiatrist while you keep doing therapy. When the assessment is outside your competence, like evaluating a young child for autism. When they need social services. When a specialist would serve them better. And when you can't set aside your own values enough to offer positive regard." },
+        { "s": "Sam", "t": "And the culture tools from DSM?" },
+        { "s": "Maya", "t": "The Outline for Cultural Formulation covers cultural identity, how the client conceptualizes distress, stressors and resilience, and cultural features of your relationship. The Cultural Formulation Interview is sixteen semi-structured questions about how the client defines the problem, what they think caused it, how they've coped, and what help they want now." },
+        { "s": "Sam", "t": "Self-check: client is in a residential program but has stabilized and has strong family support. What's the level-of-care principle?" },
+        { "s": "Maya", "t": "Least restrictive setting that meets their needs, so step down, perhaps to intensive outpatient." }
+      ]
+    }
+  ],
+  "flashcards": [
+    { "id": "ad-02-c1", "q": "What takes priority at the start of an intake?", "a": "Screening for legal, ethical, and safety issues. Suicidal ideation or medical danger shifts the session to crisis assessment and possible referral." },
+    { "id": "ad-02-c2", "q": "Precipitating vs. predisposing vs. maintaining factors", "a": "Precipitating: what triggered the problem. Predisposing: risk factors that made the client vulnerable. Maintaining: what keeps it going." },
+    { "id": "ad-02-c3", "q": "Person-in-environment framework", "a": "Views the client as part of an environmental system with reciprocal influences, so interventions aim to improve the fit between client and environment." },
+    { "id": "ad-02-c4", "q": "Why isn't the presenting problem always the real problem?", "a": "It may be a distortion of the actual issue or a safer topic to disclose; problems sit within a larger problem system." },
+    { "id": "ad-02-c5", "q": "Name five cues for immediate medical referral", "a": "Delirium or dementia signs, long-standing depression, abrupt personality change, heavy substance use, serious eating disturbance, new physical symptoms (chest pain, dizziness)." },
+    { "id": "ad-02-c6", "q": "Major risk with MAOIs", "a": "Hypertensive crisis when combined with tyramine-rich foods (aged cheese, cured meats) or certain drugs." },
+    { "id": "ad-02-c7", "q": "Tricyclic antidepressant side effects", "a": "Anticholinergic effects (dry mouth, blurred vision, constipation, urinary retention), cardiovascular effects, weight gain, sedation." },
+    { "id": "ad-02-c8", "q": "Signs of lithium toxicity", "a": "Diarrhea, vomiting, sedation, slurred speech, poor coordination, confusion. Needs urgent medical attention." },
+    { "id": "ad-02-c9", "q": "Neuroleptic malignant syndrome", "a": "A dangerous antipsychotic reaction: rapid muscle rigidity, high fever, fast heart rate, altered consciousness. Medical emergency." },
+    { "id": "ad-02-c10", "q": "Tardive dyskinesia", "a": "An extrapyramidal side effect of traditional antipsychotics: involuntary tics of the face, tongue, and limbs." },
+    { "id": "ad-02-c11", "q": "Why are older adults at greater medication risk?", "a": "Slower liver and kidney clearance, more side effects and interactions, and intentional or accidental misuse (missed doses, stretching pills)." },
+    { "id": "ad-02-c12", "q": "Substance use screeners to know", "a": "SASSI-4 (SASSI-A2 for ages 12-18), CAGE, CAGE-AID, MAST, DAST, T-ACE, Alcohol Dependence Scale." },
+    { "id": "ad-02-c13", "q": "Indicators for inpatient substance treatment", "a": "Imminent danger, high-risk withdrawal (seizures, DTs), serious medical or psychiatric problems, high tolerance, failed outpatient treatment, no support, severe impairment." },
+    { "id": "ad-02-c14", "q": "Four criteria for medical necessity", "a": "Treats DSM-5-TR symptoms, follows evidence-based standards, uses the least restrictive setting, and costs no more than equally effective alternatives." },
+    { "id": "ad-02-c15", "q": "Four areas of the DSM-5-TR Outline for Cultural Formulation", "a": "Cultural identity; cultural conceptualization of distress; psychosocial stressors and cultural features of vulnerability and resilience; cultural features of the client-clinician relationship." },
+    { "id": "ad-02-c16", "q": "Cultural Formulation Interview format", "a": "Semi-structured, 16 questions, four domains: definition of the problem; perceptions of cause, context, support; self-coping and past help-seeking; current help-seeking." },
+    { "id": "ad-02-c17", "q": "When must a counselor refer due to personal values?", "a": "When they cannot bracket their beliefs enough to provide the client positive regard (ACA Code)." }
+  ],
+  "quiz": [
+    {
+      "id": "ad-02-q1",
+      "q": "Ten minutes into an intake, a client says she has been drinking heavily for weeks and stopped two days ago. She is sweating and her hands shake. What should the counselor do first?",
+      "options": ["Complete the biopsychosocial history", "Administer the SASSI-4", "Arrange immediate medical evaluation for possible withdrawal", "Schedule weekly outpatient counseling"],
+      "answer": 2,
+      "why": "Alcohol withdrawal can be medically dangerous (seizures, DTs). Medical safety comes before completing the intake."
+    },
+    {
+      "id": "ad-02-q2",
+      "q": "A 58-year-old man with no psychiatric history shows an abrupt personality change over two months. The counselor's priority is to:",
+      "options": ["Diagnose a personality disorder", "Refer for a medical evaluation", "Begin cognitive restructuring", "Administer the MMPI-3"],
+      "answer": 1,
+      "why": "Abrupt personality change is a red flag for an undiagnosed medical or neurological condition and warrants medical referral."
+    },
+    {
+      "id": "ad-02-q3",
+      "q": "A client on an MAOI asks whether diet matters. The counselor should know the main concern is:",
+      "options": ["Weight gain from carbohydrates", "Hypertensive crisis with tyramine-rich foods", "Lithium toxicity", "Tardive dyskinesia"],
+      "answer": 1,
+      "why": "MAOIs interact with tyramine (aged cheese, cured meats) and can trigger a dangerous spike in blood pressure. Refer dietary questions to the prescriber."
+    },
+    {
+      "id": "ad-02-q4",
+      "q": "A client taking lithium reports vomiting, diarrhea, slurred speech, and unsteadiness. The counselor should:",
+      "options": ["Reassure her these are normal early side effects", "Encourage urgent medical attention for possible toxicity", "Suggest she take an extra dose", "Address it at the next session"],
+      "answer": 1,
+      "why": "These are signs of lithium toxicity, which is a medical emergency."
+    },
+    {
+      "id": "ad-02-q5",
+      "q": "Which principle guides placement in the appropriate level of care?",
+      "options": ["Client preference only", "Most intensive setting available", "Medical necessity and the least restrictive setting", "The counselor's theoretical orientation"],
+      "answer": 2,
+      "why": "Medical necessity requires effective, evidence-based services in the least restrictive setting at reasonable cost."
+    },
+    {
+      "id": "ad-02-q6",
+      "q": "Parents seek counseling for their son's falling grades. During intake they argue repeatedly about money and infidelity. This best illustrates that:",
+      "options": ["The presenting problem may differ from the underlying problem", "The son should be diagnosed with ADHD", "The counselor should refer the son for testing", "Couples work is unethical here"],
+      "answer": 0,
+      "why": "The presenting problem may be a safer focus; problems sit within a larger family system."
+    },
+    {
+      "id": "ad-02-q7",
+      "q": "Which screening instrument specifically adds questions about drugs to a brief alcohol screener?",
+      "options": ["MAST", "CAGE-AID", "T-ACE", "BDI-II"],
+      "answer": 1,
+      "why": "CAGE-AID adapts the CAGE to include other drugs."
+    },
+    {
+      "id": "ad-02-q8",
+      "q": "Before calling a client's psychiatrist to coordinate care, the counselor must:",
+      "options": ["Inform the client afterward", "Obtain a signed release of information", "Get a court order", "Consult a supervisor only"],
+      "answer": 1,
+      "why": "Written consent (a release of information) is required before sharing information with other providers."
+    },
+    {
+      "id": "ad-02-q9",
+      "q": "Which is an indicator for inpatient rather than outpatient substance treatment?",
+      "options": ["First outpatient attempt beginning next week", "Strong family support", "History of withdrawal seizures", "Mild weekend binge drinking"],
+      "answer": 2,
+      "why": "High-risk withdrawal (seizures, delirium tremens) calls for medically supervised detox, usually inpatient."
+    },
+    {
+      "id": "ad-02-q10",
+      "q": "In the Outline for Cultural Formulation, which area examines how culture shapes the therapeutic relationship?",
+      "options": ["Cultural identity", "Cultural conceptualization of distress", "Psychosocial stressors", "Cultural features of the client-clinician relationship"],
+      "answer": 3,
+      "why": "The fourth area addresses cultural features of the relationship between client and clinician."
+    }
+  ]
+}

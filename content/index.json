@@ -1,0 +1,158 @@
+{
+ "book": {
+  "title": "Counseling NCMHCE Exam Study, Volume I",
+  "note": "Study units are written from your purchased copy and are only visible after signing in."
+ },
+ "areas": [
+  {
+   "id": "ad",
+   "name": "Assessment & Diagnosis"
+  },
+  {
+   "id": "cca",
+   "name": "Core Counseling Attributes"
+  }
+ ],
+ "outlines": {
+  "cur": {
+   "name": "current NCMHCE",
+   "short": "Current exam",
+   "cases": 11,
+   "minutes": 255,
+   "from": "",
+   "domains": [
+    {
+     "id": "1",
+     "name": "Professional Practice & Ethics",
+     "weight": 15
+    },
+    {
+     "id": "2",
+     "name": "Intake, Assessment & Diagnosis",
+     "weight": 25
+    },
+    {
+     "id": "3",
+     "name": "Areas of Clinical Focus",
+     "weight": 0
+    },
+    {
+     "id": "4",
+     "name": "Treatment Planning",
+     "weight": 15
+    },
+    {
+     "id": "5",
+     "name": "Counseling Skills & Interventions",
+     "weight": 30
+    },
+    {
+     "id": "6",
+     "name": "Core Counseling Attributes",
+     "weight": 15
+    }
+   ]
+  },
+  "n27": {
+   "name": "2027 NCMHCE",
+   "short": "2027 exam",
+   "cases": 10,
+   "minutes": 225,
+   "from": "2027-07-01",
+   "domains": [
+    {
+     "id": "1",
+     "name": "Professional Development & Self-Awareness",
+     "weight": 15
+    },
+    {
+     "id": "2",
+     "name": "Intake & Assessment",
+     "weight": 18
+    },
+    {
+     "id": "3",
+     "name": "Treatment Planning & Continuity of Care",
+     "weight": 15
+    },
+    {
+     "id": "4",
+     "name": "Provision of Counseling Interventions",
+     "weight": 20
+    },
+    {
+     "id": "5",
+     "name": "Indirect Client Care",
+     "weight": 12
+    },
+    {
+     "id": "6",
+     "name": "Legal & Ethical Compliance",
+     "weight": 20
+    }
+   ]
+  }
+ },
+ "resources": [
+  {
+   "title": "NBCC sample case study",
+   "url": "https://www.nbcc.org/Exams/ExamPrep",
+   "note": "Official free sample case from the exam's publisher. Best match for real question style."
+  },
+  {
+   "title": "NCMHCE content outline",
+   "url": "https://nbcc.org/exams/ncmhce",
+   "note": "The official domain list and the 2027 exam specifications."
+  },
+  {
+   "title": "DSM-5-TR online assessment measures",
+   "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/educational-resources/assessment-measures",
+   "note": "Free APA cross-cutting, severity, and WHODAS measures discussed in the book."
+  }
+ ],
+ "units": [
+  {
+   "id": "ad-01-foundations",
+   "title": "Assessment Foundations & Clinical Judgment",
+   "domain": "ad",
+   "area": "Assessment & Diagnosis",
+   "order": 1,
+   "summary": "How counselors choose assessment strategies, why no single source should drive a decision, the biases that distort clinical judgment, when statistical prediction beats intuition, and how culture shapes every step of assessment.",
+   "cur": "2",
+   "n27": "2",
+   "parts": 5,
+   "cards": 16,
+   "quiz": 10,
+   "minutes": 8
+  },
+  {
+   "id": "ad-02-intake",
+   "title": "The Intake Interview",
+   "domain": "ad",
+   "area": "Assessment & Diagnosis",
+   "order": 2,
+   "summary": "What to gather at intake: legal and safety screening, the biopsychosocial history, social functioning, medical history and medication side effects, substance use, level of care, referrals, and the DSM-5-TR cultural formulation tools.",
+   "cur": "2",
+   "n27": "2",
+   "parts": 5,
+   "cards": 17,
+   "quiz": 10,
+   "minutes": 7
+  },
+  {
+   "id": "ad-03-interviews-tools",
+   "title": "Diagnostic Interviews, Checklists & Rating Scales",
+   "domain": "ad",
+   "area": "Assessment & Diagnosis",
+   "order": 3,
+   "summary": "Unstructured, structured, and semi-structured diagnostic interviews, the DSM-5-TR emerging measures (cross-cutting, severity, WHODAS 2.0, personality inventories), common checklists like the SCL-90-R and ASEBA, and rating scale errors.",
+   "cur": "2",
+   "n27": "2",
+   "parts": 4,
+   "cards": 17,
+   "quiz": 10,
+   "minutes": 5
+  }
+ ],
+ "cases": []
+}
